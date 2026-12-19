@@ -46,7 +46,7 @@
                 <p class="section-label">About Me</p>
                 <h2>Who I Am as a Developer</h2>
                 <p>
-                    My current focus is C++ fundamentals, especially input validation, game state, and saving player-created content. My next goal is to bring those skills into a small game-jam prototype and get feedback from other developers.
+                    My current focus is C++ fundamentals, especially input validation, game state, and saving content that players create. My next goal is to bring those skills into a small prototype for a game jam and get feedback from other developers.
                 </p>
 
                 <div class="skills-grid">
@@ -57,7 +57,7 @@
 
                     <article class="info-card">
                         <h3>Tools</h3>
-                        <p>Visual Studio, Git, GitHub</p>
+                        <p>Visual Studio, Git, GitHub, ChatGPT (AI assistance)</p>
                     </article>
 
                     <article class="info-card">
@@ -73,7 +73,7 @@
                 <p class="section-label">Featured Work</p>
                 <h2>Projects</h2>
                 <p class="section-intro">
-                    A four-week console project that grew from a basic question-and-answer loop into a game with editable answer packs.
+                    This console project started as a simple game inspired by the classic Magic 8 Ball: ask a question and get a preset response. Now you can create and edit your own answer packs and mix them to choose which responses the game can give.
                 </p>
 
                 <div class="project-grid">
@@ -95,7 +95,10 @@
 
                             <h4>What I Learned</h4>
                             <p>
-                                One challenge was figuring out how the program could tell where one pack ends and the next begins. I learned how saving the answer count gives the loader that boundary. I verified the behavior by replacing an answer, quitting, and finding the new answer after reopening the game.
+                                File streams clicked for me when I realized they work a lot like <code>cin</code> and <code>cout</code>, just with a file instead of the console. To see if saving actually worked, I changed an answer in a custom pack, quit the game, and reopened it. The edited answer was still there.
+                            </p>
+                            <p>
+                                ChatGPT helped me scaffold the early versions and put together handover notes going into Weeks 3 and 4.
                             </p>
 
                             <div class="project-links">
